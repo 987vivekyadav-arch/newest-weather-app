@@ -100,11 +100,7 @@ function Weather({ input, setInput, weather, setWeather }) {
 
         <h2 className="cityName">{weather?.name}</h2>
 
-        <img
-          className="weatherIcon"
-          src={`https://openweathermap.org/img/wn/${weather?.weather?.[0]?.icon}@2x.png`}
-          alt="Weather Icon"
-        />
+    
 
         <h1 className="temperature">{weather?.main?.temp}°C</h1>
 
