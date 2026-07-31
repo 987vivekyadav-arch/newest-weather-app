@@ -56,24 +56,41 @@
 }@media (max-width:768px){
 
 .forecast{
-    width:95%;
+    width:100%;
     padding:20px;
     margin:20px auto;
 }
 
+.forecast h2{
+    text-align:center;
+    font-size:24px;
+}
+
 .forecastRow{
-    display: flex;
-    flex-wrap: wrap;
+    display:flex;
+    flex-wrap:wrap;
     justify-content:center;
-    gap: 15px;
+    gap:15px;
 }
 
 .forecastBox{
-    width:130px;
+    width:140px;
+    min-width:140px;
+    flex:none;
+    padding:15px;
 }
 
-.forecastTitle{
-    text-align:center;
+.forecastBox img{
+    width:50px;
+    height:50px;
+}
+
+.forecastBox p:first-child{
+    font-size:14px;
+}
+
+.forecastBox p:last-child{
+    font-size:18px;
 }
 
 }
