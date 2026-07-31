@@ -17,7 +17,7 @@ const navigate=useNavigate();
 
       <p className="icon">⛅</p>
 
-      <h1 className="temp"     >32</h1>
+      <h1 className="temp"     >32°C</h1>
 
       <h2 className="description"     >Clear Sky</h2>
 

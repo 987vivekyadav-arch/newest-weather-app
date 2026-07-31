@@ -158,11 +158,15 @@ transform: scale(1.2);
     flex-wrap:wrap;
     justify-content:center;
     gap:12px;
-}
-
-.cityBtn{
-    padding:10px 20px;
-    font-size:15px;
+}.cityBtn{
+    border:none;
+    padding:10px 25px;
+    border-radius:25px;
+    background:white;
+    color:#222;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
 }
 
 .backBtn{
