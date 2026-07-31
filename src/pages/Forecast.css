@@ -58,10 +58,14 @@
 .forecast{
     width:95%;
     padding:20px;
+    margin:20px auto;
 }
 
 .forecastRow{
+    display: flex;
+    flex-wrap: wrap;
     justify-content:center;
+    gap: 15px;
 }
 
 .forecastBox{

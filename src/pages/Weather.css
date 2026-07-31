@@ -124,6 +124,10 @@ transform: scale(1.2);
 }
 
 @media (max-width:768px){
+    .searchTitle{
+        font-size: 55px;
+        line-height: 1.1;
+    }
 
 .searchBox{
     flex-direction:column;
@@ -141,15 +145,17 @@ transform: scale(1.2);
 .cityButtons{
     flex-wrap:wrap;
     justify-content:center;
+    gap: 15px;
 }
 
 .card{
     width:95%;
     padding:20px;
+    margin:20px auto;
 }
 
 .weatherTemp{
-    font-size:50px;
+    font-size:60px;
 }
 
 }
