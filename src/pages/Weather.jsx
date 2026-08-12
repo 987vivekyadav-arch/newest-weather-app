@@ -4,6 +4,18 @@ import { useNavigate } from "react-router-dom";
 import Forecast from "./Forecast"
 function Weather({ input, setInput, weather, setWeather }) {
 
+  React.useEffect(function(){
+fetch(`https://api.openweathermap.org/data/2.5/weather?q=Kanpur&appid=99ac32d43256e641ae296c8621ae85b8&units=metric`)
+      .then(function (response) {
+        return response.json();
+      })
+      .then(function (data) {
+        setWeather(data);
+      });
+
+},[])
+  
+
   function searchWeather(city) {
     fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=99ac32d43256e641ae296c8621ae85b8&units=metric`)
       .then(function (response) {

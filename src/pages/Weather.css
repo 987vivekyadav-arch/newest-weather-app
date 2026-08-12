@@ -107,8 +107,9 @@ transform: scale(1.2);
 }
 
 .temperature{
-    font-size:70px;
+    font-size:40px;
     margin:10px 0;
+    margin-bottom: 20px;
 }
 
 .description{

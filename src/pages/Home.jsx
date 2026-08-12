@@ -2,8 +2,11 @@ import React from "react";
 import "./Home.css";
 import {useNavigate}from "react-router-dom"
 
-function Home() {
+function Home(input, setInput, weather, setWeather) {
 const navigate=useNavigate();
+
+
+
 
   return (
     <div className="home">
@@ -17,7 +20,7 @@ const navigate=useNavigate();
 
       <p className="icon">⛅</p>
 
-      <h1 className="temp"     >32°C</h1>
+      <h1 className="temp">32°C</h1>
 
       <h2 className="description"     >Clear Sky</h2>
 

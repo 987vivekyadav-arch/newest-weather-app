@@ -3,7 +3,7 @@ import Home from "./pages/Home";
 import Weather from "./pages/Weather";
 import {Routes,Route} from "react-router-dom"
 function App() {
-const[input,setInput]=React.useState("");
+const[input,setInput]=React.useState("Kanpur");
 const[weather,setWeather]= React.useState("null")
 
   return (
@@ -11,7 +11,13 @@ const[weather,setWeather]= React.useState("null")
     <Routes>
     
   <Route path="/" 
-  element= {<Home />}  />
+  element= {<Home
+  input={input}
+   setInput={setInput}
+   weather={weather}
+   setWeather={setWeather}
+  
+  />}  />
    <Route path="/weather"  
    element={<Weather
    input={input}
